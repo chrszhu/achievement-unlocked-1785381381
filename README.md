@@ -14,3 +14,6 @@ Exercises the following GitHub achievement triggers in an automated, policy-comp
 | Pair Extraordinaire | Automated |
 
 > **Note**: No branch protection is set on `main` so PRs can be self-merged (required for YOLO).
+
+## 🤝 Pair Programming Session
+Co-authored section for Pair Extraordinaire achievement.
